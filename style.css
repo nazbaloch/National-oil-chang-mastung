@@ -1,0 +1,443 @@
+/* Shop Gallery */
+
+.gallery {
+    padding: 60px 8%;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.gallery h2 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.gallery p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-card {
+    overflow: hidden;
+    border-radius: 12px;
+    height: 260px;
+    background: #ddd;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.gallery-card img:hover {
+    transform: scale(1.08);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-card {
+        height: 250px;
+    }
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f6f2;
+    color: #172337;
+}
+
+header {
+    background: #101a2a;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo h2 {
+    color: #f2b847;
+}
+
+.logo span {
+    color: white;
+    font-size: 13px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f2b847;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Home section */
+
+.hero {
+    min-height: 570px;
+    background:
+        linear-gradient(
+            rgba(16,26,42,.82),
+            rgba(16,26,42,.82)
+        ),
+        url("assets/shop-front.jpg") center/cover;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #f2b847;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #f2b847;
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background: #f2b847;
+    color: #101a2a;
+    padding: 14px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+.whatsapp {
+    background: #20bd69;
+    color: white;
+}
+
+/* General sections */
+
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #172337;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    text-align: left;
+}
+
+.about img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Services */
+
+.services {
+    background: #101a2a;
+    color: white;
+}
+
+.services h2 {
+    color: white;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: #1c2b40;
+    padding: 35px 20px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    background: #f2b847;
+    color: #101a2a;
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    line-height: 1.7;
+}
+
+/* Products */
+
+.products {
+    background: #e9e5dc;
+}
+
+.products img {
+    display: block;
+    width: 75%;
+    max-height: 400px;
+    object-fit: cover;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+/* Gallery */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.02);
+}
+
+
+
+/* Video */
+
+.video-section {
+    background: #101a2a;
+    color: white;
+}
+
+.video-section h2 {
+    color: white;
+}
+
+.video-section video {
+    width: 80%;
+    max-height: 450px;
+    border-radius: 10px;
+}
+
+/* Contact */
+
+.contact {
+    background: #172438;
+    color: white;
+}
+
+.contact h2 {
+    color: #f2b847;
+}
+
+.contact h3 {
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 15px 0;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+    background: #0c1421;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #101a2a;
+        padding: 20px;
+    }
+
+    nav.open {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+        height: 280px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 250px;
+    }
+
+    .products img,
+    .video-section video {
+        width: 100%;
+    }
+
+    .section {
+        padding: 55px 5%;
+    }
+
+}
+
+.hero {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tezgz_K9w3nUXWndxgblaWbsVoRnUWsN42sCbT-HUv_dibafNgD_5m1M6HbdvEOiEhLEjgUb2z3p8Ix1ytztNJ2hhyqa5vOfhn6-NRpVuwBiaeVjpEMfCCe_HJSw09aYVl_EusyPPoiza7=s1360-w1360-h1020-rw");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* TikTok Video Section */
+.tiktok-section {
+    padding: 50px 20px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.tiktok-section h2 {
+    font-size: 32px;
+    color: #c62828;
+    margin-bottom: 10px;
+}
+
+.tiktok-section p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.tiktok-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
